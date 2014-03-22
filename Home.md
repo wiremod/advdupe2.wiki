@@ -1,0 +1,1 @@
+Welcome to the advdupe2 wiki!
